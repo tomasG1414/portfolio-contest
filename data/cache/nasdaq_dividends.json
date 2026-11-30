@@ -1559,6 +1559,15 @@
  ],
  "INTU": [
   {
+   "exOrEffDate": "01/08/2027",
+   "type": "Cash",
+   "amount": "$1.38",
+   "declarationDate": "11/17/2026",
+   "recordDate": "01/08/2027",
+   "paymentDate": "01/15/2027",
+   "currency": "USD"
+  },
+  {
    "exOrEffDate": "10/08/2026",
    "type": "Cash",
    "amount": "$1.38",
@@ -1619,15 +1628,6 @@
    "declarationDate": "02/20/2025",
    "recordDate": "04/10/2025",
    "paymentDate": "04/18/2025",
-   "currency": "USD"
-  },
-  {
-   "exOrEffDate": "01/10/2025",
-   "type": "Cash",
-   "amount": "$1.04",
-   "declarationDate": "11/19/2024",
-   "recordDate": "01/09/2025",
-   "paymentDate": "01/17/2025",
    "currency": "USD"
   }
  ],
@@ -2009,6 +2009,15 @@
  ],
  "ADI": [
   {
+   "exOrEffDate": "12/07/2026",
+   "type": "Cash",
+   "amount": "$1.10",
+   "declarationDate": "11/23/2026",
+   "recordDate": "12/07/2026",
+   "paymentDate": "12/21/2026",
+   "currency": "USD"
+  },
+  {
    "exOrEffDate": "09/01/2026",
    "type": "Cash",
    "amount": "$1.10",
@@ -2069,15 +2078,6 @@
    "declarationDate": "02/18/2025",
    "recordDate": "03/04/2025",
    "paymentDate": "03/17/2025",
-   "currency": "USD"
-  },
-  {
-   "exOrEffDate": "12/09/2024",
-   "type": "Cash",
-   "amount": "$0.92",
-   "declarationDate": "11/25/2024",
-   "recordDate": "12/09/2024",
-   "paymentDate": "12/20/2024",
    "currency": "USD"
   }
  ],
@@ -3720,6 +3720,15 @@
  "TSLA": [],
  "NXPI": [
   {
+   "exOrEffDate": "12/09/2026",
+   "type": "Cash",
+   "amount": "$1.014",
+   "declarationDate": "11/18/2026",
+   "recordDate": "12/09/2026",
+   "paymentDate": "01/07/2027",
+   "currency": "USD"
+  },
+  {
    "exOrEffDate": "09/16/2026",
    "type": "Cash",
    "amount": "$1.014",
@@ -3780,15 +3789,6 @@
    "declarationDate": "03/06/2025",
    "recordDate": "03/19/2025",
    "paymentDate": "04/09/2025",
-   "currency": "USD"
-  },
-  {
-   "exOrEffDate": "12/05/2024",
-   "type": "Cash",
-   "amount": "$1.014",
-   "declarationDate": "11/21/2024",
-   "recordDate": "12/05/2024",
-   "paymentDate": "01/08/2025",
    "currency": "USD"
   }
  ],
