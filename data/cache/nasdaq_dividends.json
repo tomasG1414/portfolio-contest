@@ -890,6 +890,15 @@
  "MNST": [],
  "MSFT": [
   {
+   "exOrEffDate": "02/18/2027",
+   "type": "Cash",
+   "amount": "$0.98",
+   "declarationDate": "12/02/2026",
+   "recordDate": "02/18/2027",
+   "paymentDate": "03/11/2027",
+   "currency": "USD"
+  },
+  {
    "exOrEffDate": "11/19/2026",
    "type": "Cash",
    "amount": "$0.98",
@@ -950,15 +959,6 @@
    "declarationDate": "03/11/2025",
    "recordDate": "05/15/2025",
    "paymentDate": "06/12/2025",
-   "currency": "USD"
-  },
-  {
-   "exOrEffDate": "02/20/2025",
-   "type": "Cash",
-   "amount": "$0.83",
-   "declarationDate": "12/03/2024",
-   "recordDate": "02/20/2025",
-   "paymentDate": "03/13/2025",
    "currency": "USD"
   }
  ],
@@ -3868,6 +3868,15 @@
  ],
  "META": [
   {
+   "exOrEffDate": "12/14/2026",
+   "type": "Cash",
+   "amount": "$0.525",
+   "declarationDate": "12/03/2026",
+   "recordDate": "12/14/2026",
+   "paymentDate": "12/22/2026",
+   "currency": "USD"
+  },
+  {
    "exOrEffDate": "09/21/2026",
    "type": "Cash",
    "amount": "$0.525",
@@ -3928,15 +3937,6 @@
    "declarationDate": "02/13/2025",
    "recordDate": "03/14/2025",
    "paymentDate": "03/26/2025",
-   "currency": "USD"
-  },
-  {
-   "exOrEffDate": "12/16/2024",
-   "type": "Cash",
-   "amount": "$0.50",
-   "declarationDate": "12/05/2024",
-   "recordDate": "12/16/2024",
-   "paymentDate": "12/27/2024",
    "currency": "USD"
   }
  ],
@@ -4298,6 +4298,15 @@
  ],
  "GEHC": [
   {
+   "exOrEffDate": "01/15/2027",
+   "type": "Cash",
+   "amount": "$0.04",
+   "declarationDate": "12/02/2026",
+   "recordDate": "01/15/2027",
+   "paymentDate": "02/12/2027",
+   "currency": "USD"
+  },
+  {
    "exOrEffDate": "10/23/2026",
    "type": "Cash",
    "amount": "$0.04",
@@ -4358,15 +4367,6 @@
    "declarationDate": "03/27/2025",
    "recordDate": "04/25/2025",
    "paymentDate": "05/15/2025",
-   "currency": "USD"
-  },
-  {
-   "exOrEffDate": "01/14/2025",
-   "type": "Cash",
-   "amount": "$0.035",
-   "declarationDate": "11/21/2024",
-   "recordDate": "01/14/2025",
-   "paymentDate": "02/14/2025",
    "currency": "USD"
   }
  ],
