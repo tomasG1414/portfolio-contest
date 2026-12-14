@@ -1,24 +1,18 @@
 {
- "fetched_at_utc": "2026-12-07T07:17:03+00:00",
- "last_price_date": "2026-12-07",
+ "fetched_at_utc": "2026-12-14T07:17:26+00:00",
+ "last_price_date": "2026-12-14",
  "universe": {
   "IBEX": {
-   "source": "scraped",
+   "source": "snapshot (scrape failed: 429 Client Error: We suspect this request is automated: if so, please respect our robot policy (https://w.wiki/4wJS). If you think you were incorrectly blocked, please contact noc@wikimedia.org reporting this message (01f0bde) for url: https://en.wikipedia.org/wiki/IBEX_35)",
    "count": 35,
    "added_vs_snapshot": [],
    "removed_vs_snapshot": []
   },
   "SX5E": {
-   "source": "scraped",
+   "source": "snapshot (scrape failed: 429 Client Error: We suspect this request is automated: if so, please respect our robot policy (https://w.wiki/4wJS). If you think you were incorrectly blocked, please contact noc@wikimedia.org reporting this message (01f0bde) for url: https://en.wikipedia.org/wiki/EURO_STOXX_50)",
    "count": 50,
-   "added_vs_snapshot": [
-    "ENGI.PA",
-    "NOKIA.HE"
-   ],
-   "removed_vs_snapshot": [
-    "VOW3.DE",
-    "WKL.AS"
-   ]
+   "added_vs_snapshot": [],
+   "removed_vs_snapshot": []
   },
   "NDX": {
    "source": "scraped",
@@ -33,7 +27,7 @@
  "meta_errors": {},
  "nasdaq_calendar_errors": [],
  "nasdaq_dividend_errors": [],
- "option_chain_rows": 30292,
+ "option_chain_rows": 37794,
  "term_structure_names": [
   "ADI",
   "ALAB",
@@ -62,7 +56,6 @@
   "MU",
   "NBIS",
   "NVDA",
-  "NXPI",
   "PANW",
   "PLTR",
   "QCOM",
@@ -73,6 +66,7 @@
   "SPCX",
   "STX",
   "TER",
+  "TSLA",
   "TXN",
   "WDC"
  ]

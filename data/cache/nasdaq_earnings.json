@@ -1,9 +1,24 @@
 {
- "2026-12-04": [
+ "2026-12-11": [
+  {
+   "symbol": "JOUT",
+   "time": "time-not-supplied",
+   "fiscalQuarterEnding": "Sep/2026"
+  },
+  {
+   "symbol": "MSB",
+   "time": "time-not-supplied",
+   "fiscalQuarterEnding": "Oct/2026"
+  },
   {
    "symbol": "AREC",
    "time": "time-not-supplied",
    "fiscalQuarterEnding": "Sep/2026"
+  },
+  {
+   "symbol": "AXR",
+   "time": "time-not-supplied",
+   "fiscalQuarterEnding": "Oct/2026"
   },
   {
    "symbol": "SIDU",
@@ -11,7 +26,7 @@
    "fiscalQuarterEnding": "Sep/2026"
   },
   {
-   "symbol": "TORO",
+   "symbol": "PFX",
    "time": "time-not-supplied",
    "fiscalQuarterEnding": "Sep/2026"
   },
@@ -21,17 +36,12 @@
    "fiscalQuarterEnding": "Sep/2026"
   },
   {
-   "symbol": "JFIN",
-   "time": "time-not-supplied",
-   "fiscalQuarterEnding": "Sep/2026"
-  },
-  {
-   "symbol": "CMCM",
-   "time": "time-not-supplied",
-   "fiscalQuarterEnding": "Sep/2026"
-  },
-  {
    "symbol": "TOUR",
+   "time": "time-not-supplied",
+   "fiscalQuarterEnding": "Sep/2026"
+  },
+  {
+   "symbol": "EDSA",
    "time": "time-not-supplied",
    "fiscalQuarterEnding": "Sep/2026"
   },
@@ -46,12 +56,17 @@
    "fiscalQuarterEnding": "Sep/2026"
   },
   {
+   "symbol": "OCCI",
+   "time": "time-not-supplied",
+   "fiscalQuarterEnding": "Oct/2026"
+  },
+  {
    "symbol": "SCLX",
    "time": "time-not-supplied",
    "fiscalQuarterEnding": "Sep/2026"
   },
   {
-   "symbol": "CETY",
+   "symbol": "REBN",
    "time": "time-not-supplied",
    "fiscalQuarterEnding": "Sep/2026"
   },
@@ -61,26 +76,21 @@
    "fiscalQuarterEnding": "Sep/2026"
   }
  ],
- "2026-12-07": [
+ "2026-12-14": [
   {
-   "symbol": "TOL",
+   "symbol": "ORCL",
    "time": "time-after-hours",
-   "fiscalQuarterEnding": "Oct/2026"
+   "fiscalQuarterEnding": "Nov/2026"
   },
   {
-   "symbol": "ODC",
+   "symbol": "ABVX",
    "time": "time-after-hours",
-   "fiscalQuarterEnding": "Oct/2026"
-  },
-  {
-   "symbol": "MOMO",
-   "time": "time-pre-market",
    "fiscalQuarterEnding": "Sep/2026"
   },
   {
-   "symbol": "CURR",
-   "time": "time-not-supplied",
-   "fiscalQuarterEnding": "Sep/2026"
+   "symbol": "KMTS",
+   "time": "time-after-hours",
+   "fiscalQuarterEnding": "Oct/2026"
   },
   {
    "symbol": "HTT",
@@ -88,7 +98,22 @@
    "fiscalQuarterEnding": "Sep/2026"
   },
   {
+   "symbol": "PLAY",
+   "time": "time-after-hours",
+   "fiscalQuarterEnding": "Oct/2026"
+  },
+  {
    "symbol": "AIV",
+   "time": "time-not-supplied",
+   "fiscalQuarterEnding": "Sep/2026"
+  },
+  {
+   "symbol": "ELVA",
+   "time": "time-after-hours",
+   "fiscalQuarterEnding": "Sep/2026"
+  },
+  {
+   "symbol": "GDEV",
    "time": "time-not-supplied",
    "fiscalQuarterEnding": "Sep/2026"
   },
@@ -98,13 +123,33 @@
    "fiscalQuarterEnding": "Sep/2026"
   },
   {
-   "symbol": "GDEV",
+   "symbol": "CBAT",
    "time": "time-not-supplied",
    "fiscalQuarterEnding": "Sep/2026"
   },
   {
-   "symbol": "CBAT",
+   "symbol": "CURR",
    "time": "time-not-supplied",
+   "fiscalQuarterEnding": "Sep/2026"
+  },
+  {
+   "symbol": "CSBR",
+   "time": "time-after-hours",
+   "fiscalQuarterEnding": "Oct/2026"
+  },
+  {
+   "symbol": "ZDGE",
+   "time": "time-pre-market",
+   "fiscalQuarterEnding": "Oct/2026"
+  },
+  {
+   "symbol": "HYFT",
+   "time": "time-after-hours",
+   "fiscalQuarterEnding": "Oct/2026"
+  },
+  {
+   "symbol": "ARKR",
+   "time": "time-after-hours",
    "fiscalQuarterEnding": "Sep/2026"
   },
   {
@@ -118,106 +163,31 @@
    "fiscalQuarterEnding": "Sep/2026"
   }
  ],
- "2026-12-08": [
+ "2026-12-15": [
   {
    "symbol": "BHP",
    "time": "time-not-supplied",
    "fiscalQuarterEnding": "Sep/2026"
   },
   {
-   "symbol": "SNPS",
+   "symbol": "HEI",
    "time": "time-after-hours",
    "fiscalQuarterEnding": "Oct/2026"
   },
   {
-   "symbol": "AZO",
-   "time": "time-pre-market",
+   "symbol": "HEI.A",
+   "time": "time-after-hours",
+   "fiscalQuarterEnding": "Oct/2026"
+  },
+  {
+   "symbol": "NDSN",
+   "time": "time-after-hours",
+   "fiscalQuarterEnding": "Oct/2026"
+  },
+  {
+   "symbol": "WOR",
+   "time": "time-after-hours",
    "fiscalQuarterEnding": "Nov/2026"
-  },
-  {
-   "symbol": "SUNB",
-   "time": "time-pre-market",
-   "fiscalQuarterEnding": "Oct/2026"
-  },
-  {
-   "symbol": "CASY",
-   "time": "time-after-hours",
-   "fiscalQuarterEnding": "Oct/2026"
-  },
-  {
-   "symbol": "SAIL",
-   "time": "time-pre-market",
-   "fiscalQuarterEnding": "Oct/2026"
-  },
-  {
-   "symbol": "GME",
-   "time": "time-not-supplied",
-   "fiscalQuarterEnding": "Oct/2026"
-  },
-  {
-   "symbol": "LULU",
-   "time": "time-after-hours",
-   "fiscalQuarterEnding": "Oct/2026"
-  },
-  {
-   "symbol": "NAVN",
-   "time": "time-after-hours",
-   "fiscalQuarterEnding": "Oct/2026"
-  },
-  {
-   "symbol": "CNM",
-   "time": "time-pre-market",
-   "fiscalQuarterEnding": "Oct/2026"
-  },
-  {
-   "symbol": "OLLI",
-   "time": "time-pre-market",
-   "fiscalQuarterEnding": "Oct/2026"
-  },
-  {
-   "symbol": "AVAV",
-   "time": "time-after-hours",
-   "fiscalQuarterEnding": "Oct/2026"
-  },
-  {
-   "symbol": "BRZE",
-   "time": "time-after-hours",
-   "fiscalQuarterEnding": "Oct/2026"
-  },
-  {
-   "symbol": "ASO",
-   "time": "time-pre-market",
-   "fiscalQuarterEnding": "Oct/2026"
-  },
-  {
-   "symbol": "KFY",
-   "time": "time-pre-market",
-   "fiscalQuarterEnding": "Oct/2026"
-  },
-  {
-   "symbol": "THO",
-   "time": "time-pre-market",
-   "fiscalQuarterEnding": "Oct/2026"
-  },
-  {
-   "symbol": "BRC",
-   "time": "time-pre-market",
-   "fiscalQuarterEnding": "Oct/2026"
-  },
-  {
-   "symbol": "UNFI",
-   "time": "time-pre-market",
-   "fiscalQuarterEnding": "Oct/2026"
-  },
-  {
-   "symbol": "WLY",
-   "time": "time-pre-market",
-   "fiscalQuarterEnding": "Oct/2026"
-  },
-  {
-   "symbol": "WLYB",
-   "time": "time-pre-market",
-   "fiscalQuarterEnding": "Oct/2026"
   },
   {
    "symbol": "DRVN",
@@ -225,49 +195,14 @@
    "fiscalQuarterEnding": "Sep/2026"
   },
   {
-   "symbol": "GIII",
-   "time": "time-pre-market",
-   "fiscalQuarterEnding": "Oct/2026"
-  },
-  {
-   "symbol": "YEXT",
-   "time": "time-pre-market",
-   "fiscalQuarterEnding": "Oct/2026"
-  },
-  {
-   "symbol": "WOOF",
-   "time": "time-after-hours",
-   "fiscalQuarterEnding": "Oct/2026"
-  },
-  {
-   "symbol": "MAMA",
-   "time": "time-after-hours",
-   "fiscalQuarterEnding": "Oct/2026"
-  },
-  {
-   "symbol": "ARQQ",
-   "time": "time-not-supplied",
-   "fiscalQuarterEnding": "Sep/2026"
-  },
-  {
-   "symbol": "BNED",
-   "time": "time-after-hours",
-   "fiscalQuarterEnding": "Oct/2026"
-  },
-  {
-   "symbol": "GLOO",
-   "time": "time-after-hours",
-   "fiscalQuarterEnding": "Oct/2026"
-  },
-  {
    "symbol": "GENC",
    "time": "time-not-supplied",
    "fiscalQuarterEnding": "Sep/2026"
   },
   {
-   "symbol": "DBI",
+   "symbol": "EH",
    "time": "time-pre-market",
-   "fiscalQuarterEnding": "Oct/2026"
+   "fiscalQuarterEnding": "Sep/2026"
   },
   {
    "symbol": "ESOA",
@@ -276,13 +211,8 @@
   },
   {
    "symbol": "VNCE",
-   "time": "time-not-supplied",
+   "time": "time-pre-market",
    "fiscalQuarterEnding": "Oct/2026"
-  },
-  {
-   "symbol": "ZENA",
-   "time": "time-not-supplied",
-   "fiscalQuarterEnding": "Sep/2026"
   },
   {
    "symbol": "HERE",
@@ -290,7 +220,17 @@
    "fiscalQuarterEnding": "Sep/2026"
   },
   {
-   "symbol": "AVXL",
+   "symbol": "OGI",
+   "time": "time-pre-market",
+   "fiscalQuarterEnding": "Sep/2026"
+  },
+  {
+   "symbol": "ZENA",
+   "time": "time-not-supplied",
+   "fiscalQuarterEnding": "Sep/2026"
+  },
+  {
+   "symbol": "CSPI",
    "time": "time-not-supplied",
    "fiscalQuarterEnding": "Sep/2026"
   },
@@ -300,7 +240,12 @@
    "fiscalQuarterEnding": "Sep/2026"
   },
   {
-   "symbol": "AFJK",
+   "symbol": "GNSS",
+   "time": "time-after-hours",
+   "fiscalQuarterEnding": "Sep/2026"
+  },
+  {
+   "symbol": "AVXL",
    "time": "time-not-supplied",
    "fiscalQuarterEnding": "Sep/2026"
   },
@@ -310,34 +255,14 @@
    "fiscalQuarterEnding": "Sep/2026"
   },
   {
-   "symbol": "ANTA",
-   "time": "time-pre-market",
-   "fiscalQuarterEnding": "Sep/2026"
-  },
-  {
-   "symbol": "VERU",
-   "time": "time-pre-market",
-   "fiscalQuarterEnding": "Sep/2026"
-  },
-  {
-   "symbol": "YQ",
-   "time": "time-not-supplied",
-   "fiscalQuarterEnding": "Sep/2026"
-  },
-  {
    "symbol": "YRD",
    "time": "time-not-supplied",
    "fiscalQuarterEnding": "Sep/2026"
   },
   {
-   "symbol": "MIND",
-   "time": "time-after-hours",
-   "fiscalQuarterEnding": "Oct/2026"
-  },
-  {
-   "symbol": "ALZN",
+   "symbol": "NMTC",
    "time": "time-not-supplied",
-   "fiscalQuarterEnding": "Oct/2026"
+   "fiscalQuarterEnding": "Sep/2026"
   },
   {
    "symbol": "FRGT",
@@ -345,46 +270,41 @@
    "fiscalQuarterEnding": "Sep/2026"
   }
  ],
- "2026-12-09": [
+ "2026-12-16": [
   {
-   "symbol": "AVGO",
-   "time": "time-after-hours",
-   "fiscalQuarterEnding": "Oct/2026"
+   "symbol": "JBL",
+   "time": "time-pre-market",
+   "fiscalQuarterEnding": "Nov/2026"
   },
   {
-   "symbol": "ADBE",
+   "symbol": "LEN",
    "time": "time-after-hours",
    "fiscalQuarterEnding": "Nov/2026"
   },
   {
-   "symbol": "CHWY",
-   "time": "time-pre-market",
-   "fiscalQuarterEnding": "Oct/2026"
-  },
-  {
-   "symbol": "CPB",
-   "time": "time-pre-market",
-   "fiscalQuarterEnding": "Oct/2026"
-  },
-  {
-   "symbol": "MTN",
+   "symbol": "LEN.B",
    "time": "time-after-hours",
-   "fiscalQuarterEnding": "Oct/2026"
+   "fiscalQuarterEnding": "Nov/2026"
   },
   {
-   "symbol": "PLAB",
+   "symbol": "TTC",
    "time": "time-pre-market",
    "fiscalQuarterEnding": "Oct/2026"
   },
   {
-   "symbol": "VRSA",
+   "symbol": "ABM",
+   "time": "time-pre-market",
+   "fiscalQuarterEnding": "Oct/2026"
+  },
+  {
+   "symbol": "EPAC",
    "time": "time-not-supplied",
-   "fiscalQuarterEnding": "Oct/2026"
+   "fiscalQuarterEnding": "Nov/2026"
   },
   {
-   "symbol": "DAKT",
+   "symbol": "MLKN",
    "time": "time-after-hours",
-   "fiscalQuarterEnding": "Oct/2026"
+   "fiscalQuarterEnding": "Nov/2026"
   },
   {
    "symbol": "NWCL",
@@ -392,19 +312,9 @@
    "fiscalQuarterEnding": "Sep/2026"
   },
   {
-   "symbol": "FEIM",
-   "time": "time-after-hours",
-   "fiscalQuarterEnding": "Oct/2026"
-  },
-  {
-   "symbol": "CGNT",
-   "time": "time-pre-market",
-   "fiscalQuarterEnding": "Oct/2026"
-  },
-  {
-   "symbol": "OXM",
-   "time": "time-after-hours",
-   "fiscalQuarterEnding": "Oct/2026"
+   "symbol": "YB",
+   "time": "time-not-supplied",
+   "fiscalQuarterEnding": "Sep/2026"
   },
   {
    "symbol": "UCFI",
@@ -412,62 +322,12 @@
    "fiscalQuarterEnding": "Sep/2026"
   },
   {
-   "symbol": "JILL",
-   "time": "time-pre-market",
-   "fiscalQuarterEnding": "Oct/2026"
-  },
-  {
-   "symbol": "JACK",
-   "time": "time-after-hours",
-   "fiscalQuarterEnding": "Sep/2026"
-  },
-  {
-   "symbol": "ASYS",
-   "time": "time-after-hours",
-   "fiscalQuarterEnding": "Sep/2026"
-  },
-  {
-   "symbol": "PPIH",
-   "time": "time-pre-market",
-   "fiscalQuarterEnding": "Oct/2026"
-  },
-  {
-   "symbol": "ELVA",
-   "time": "time-not-supplied",
-   "fiscalQuarterEnding": "Sep/2026"
-  },
-  {
-   "symbol": "EH",
-   "time": "time-not-supplied",
-   "fiscalQuarterEnding": "Sep/2026"
-  },
-  {
-   "symbol": "USAU",
-   "time": "time-not-supplied",
-   "fiscalQuarterEnding": "Oct/2026"
-  },
-  {
    "symbol": "CAAS",
    "time": "time-not-supplied",
    "fiscalQuarterEnding": "Sep/2026"
   },
   {
-   "symbol": "KEQU",
-   "time": "time-after-hours",
-   "fiscalQuarterEnding": "Oct/2026"
-  },
-  {
-   "symbol": "NTRB",
-   "time": "time-not-supplied",
-   "fiscalQuarterEnding": "Oct/2026"
-  },
-  {
-   "symbol": "SPWH",
-   "time": "time-after-hours",
-   "fiscalQuarterEnding": "Oct/2026"
-  },
-  {
-   "symbol": "LITB",
+   "symbol": "OPXS",
    "time": "time-not-supplied",
    "fiscalQuarterEnding": "Sep/2026"
   },
@@ -477,17 +337,12 @@
    "fiscalQuarterEnding": "Sep/2026"
   },
   {
-   "symbol": "CULP",
+   "symbol": "AACG",
    "time": "time-not-supplied",
-   "fiscalQuarterEnding": "Oct/2026"
-  },
-  {
-   "symbol": "DLHC",
-   "time": "time-after-hours",
    "fiscalQuarterEnding": "Sep/2026"
   },
   {
-   "symbol": "AACG",
+   "symbol": "JOB",
    "time": "time-not-supplied",
    "fiscalQuarterEnding": "Sep/2026"
   },
@@ -497,17 +352,7 @@
    "fiscalQuarterEnding": "Sep/2026"
   },
   {
-   "symbol": "SKIL",
-   "time": "time-after-hours",
-   "fiscalQuarterEnding": "Oct/2026"
-  },
-  {
    "symbol": "OPHI",
-   "time": "time-not-supplied",
-   "fiscalQuarterEnding": "Sep/2026"
-  },
-  {
-   "symbol": "CETY",
    "time": "time-not-supplied",
    "fiscalQuarterEnding": "Sep/2026"
   },
@@ -542,356 +387,6 @@
    "fiscalQuarterEnding": "Sep/2026"
   }
  ],
- "2026-12-10": [
-  {
-   "symbol": "COST",
-   "time": "time-after-hours",
-   "fiscalQuarterEnding": "Nov/2026"
-  },
-  {
-   "symbol": "CIEN",
-   "time": "time-pre-market",
-   "fiscalQuarterEnding": "Oct/2026"
-  },
-  {
-   "symbol": "BIRK",
-   "time": "time-pre-market",
-   "fiscalQuarterEnding": "Sep/2026"
-  },
-  {
-   "symbol": "PL",
-   "time": "time-after-hours",
-   "fiscalQuarterEnding": "Oct/2026"
-  },
-  {
-   "symbol": "FIZZ",
-   "time": "time-not-supplied",
-   "fiscalQuarterEnding": "Oct/2026"
-  },
-  {
-   "symbol": "UEC",
-   "time": "time-pre-market",
-   "fiscalQuarterEnding": "Oct/2026"
-  },
-  {
-   "symbol": "RH",
-   "time": "time-not-supplied",
-   "fiscalQuarterEnding": "Oct/2026"
-  },
-  {
-   "symbol": "HUBG",
-   "time": "time-not-supplied",
-   "fiscalQuarterEnding": "Sep/2026"
-  },
-  {
-   "symbol": "VZLA",
-   "time": "time-not-supplied",
-   "fiscalQuarterEnding": "Oct/2026"
-  },
-  {
-   "symbol": "UROY",
-   "time": "time-not-supplied",
-   "fiscalQuarterEnding": "Oct/2026"
-  },
-  {
-   "symbol": "MITK",
-   "time": "time-after-hours",
-   "fiscalQuarterEnding": "Sep/2026"
-  },
-  {
-   "symbol": "NX",
-   "time": "time-not-supplied",
-   "fiscalQuarterEnding": "Oct/2026"
-  },
-  {
-   "symbol": "QUIT",
-   "time": "time-not-supplied",
-   "fiscalQuarterEnding": "Sep/2026"
-  },
-  {
-   "symbol": "SFIX",
-   "time": "time-after-hours",
-   "fiscalQuarterEnding": "Oct/2026"
-  },
-  {
-   "symbol": "FWDI",
-   "time": "time-not-supplied",
-   "fiscalQuarterEnding": "Sep/2026"
-  },
-  {
-   "symbol": "LOVE",
-   "time": "time-pre-market",
-   "fiscalQuarterEnding": "Oct/2026"
-  },
-  {
-   "symbol": "IMPP",
-   "time": "time-not-supplied",
-   "fiscalQuarterEnding": "Sep/2026"
-  },
-  {
-   "symbol": "LEE",
-   "time": "time-pre-market",
-   "fiscalQuarterEnding": "Sep/2026"
-  },
-  {
-   "symbol": "VRA",
-   "time": "time-pre-market",
-   "fiscalQuarterEnding": "Oct/2026"
-  },
-  {
-   "symbol": "DLTH",
-   "time": "time-pre-market",
-   "fiscalQuarterEnding": "Oct/2026"
-  },
-  {
-   "symbol": "HOFT",
-   "time": "time-pre-market",
-   "fiscalQuarterEnding": "Oct/2026"
-  },
-  {
-   "symbol": "ICG",
-   "time": "time-not-supplied",
-   "fiscalQuarterEnding": "Sep/2026"
-  },
-  {
-   "symbol": "LAKE",
-   "time": "time-after-hours",
-   "fiscalQuarterEnding": "Oct/2026"
-  },
-  {
-   "symbol": "DOYU",
-   "time": "time-not-supplied",
-   "fiscalQuarterEnding": "Sep/2026"
-  },
-  {
-   "symbol": "MAYS",
-   "time": "time-not-supplied",
-   "fiscalQuarterEnding": "Oct/2026"
-  },
-  {
-   "symbol": "RENT",
-   "time": "time-pre-market",
-   "fiscalQuarterEnding": "Oct/2026"
-  },
-  {
-   "symbol": "RFL",
-   "time": "time-not-supplied",
-   "fiscalQuarterEnding": "Oct/2026"
-  },
-  {
-   "symbol": "CMTL",
-   "time": "time-not-supplied",
-   "fiscalQuarterEnding": "Oct/2026"
-  },
-  {
-   "symbol": "BCTX",
-   "time": "time-not-supplied",
-   "fiscalQuarterEnding": "Oct/2026"
-  },
-  {
-   "symbol": "BZAI",
-   "time": "time-not-supplied",
-   "fiscalQuarterEnding": "Sep/2026"
-  },
-  {
-   "symbol": "LIVE",
-   "time": "time-pre-market",
-   "fiscalQuarterEnding": "Sep/2026"
-  },
-  {
-   "symbol": "SHPH",
-   "time": "time-not-supplied",
-   "fiscalQuarterEnding": "Sep/2026"
-  },
-  {
-   "symbol": "PRT",
-   "time": "time-not-supplied",
-   "fiscalQuarterEnding": "Sep/2026"
-  },
-  {
-   "symbol": "DTSS",
-   "time": "time-not-supplied",
-   "fiscalQuarterEnding": "Sep/2026"
-  },
-  {
-   "symbol": "MTR",
-   "time": "time-not-supplied",
-   "fiscalQuarterEnding": "Sep/2026"
-  },
-  {
-   "symbol": "SEGG",
-   "time": "time-not-supplied",
-   "fiscalQuarterEnding": "Sep/2026"
-  },
-  {
-   "symbol": "CIIT",
-   "time": "time-not-supplied",
-   "fiscalQuarterEnding": "Oct/2026"
-  },
-  {
-   "symbol": "ITP",
-   "time": "time-not-supplied",
-   "fiscalQuarterEnding": "Sep/2026"
-  }
- ],
- "2026-12-11": [
-  {
-   "symbol": "JOUT",
-   "time": "time-pre-market",
-   "fiscalQuarterEnding": "Sep/2026"
-  },
-  {
-   "symbol": "MSB",
-   "time": "time-not-supplied",
-   "fiscalQuarterEnding": "Oct/2026"
-  },
-  {
-   "symbol": "AXR",
-   "time": "time-not-supplied",
-   "fiscalQuarterEnding": "Oct/2026"
-  },
-  {
-   "symbol": "PFX",
-   "time": "time-not-supplied",
-   "fiscalQuarterEnding": "Sep/2026"
-  },
-  {
-   "symbol": "ZDGE",
-   "time": "time-not-supplied",
-   "fiscalQuarterEnding": "Oct/2026"
-  },
-  {
-   "symbol": "EDSA",
-   "time": "time-not-supplied",
-   "fiscalQuarterEnding": "Sep/2026"
-  }
- ],
- "2026-12-14": [
-  {
-   "symbol": "ORCL",
-   "time": "time-after-hours",
-   "fiscalQuarterEnding": "Nov/2026"
-  },
-  {
-   "symbol": "ABVX",
-   "time": "time-after-hours",
-   "fiscalQuarterEnding": "Sep/2026"
-  },
-  {
-   "symbol": "KMTS",
-   "time": "time-after-hours",
-   "fiscalQuarterEnding": "Oct/2026"
-  },
-  {
-   "symbol": "SGU",
-   "time": "time-not-supplied",
-   "fiscalQuarterEnding": "Sep/2026"
-  },
-  {
-   "symbol": "PLAY",
-   "time": "time-after-hours",
-   "fiscalQuarterEnding": "Oct/2026"
-  },
-  {
-   "symbol": "VIRC",
-   "time": "time-not-supplied",
-   "fiscalQuarterEnding": "Oct/2026"
-  },
-  {
-   "symbol": "COE",
-   "time": "time-not-supplied",
-   "fiscalQuarterEnding": "Sep/2026"
-  }
- ],
- "2026-12-15": [
-  {
-   "symbol": "NDSN",
-   "time": "time-after-hours",
-   "fiscalQuarterEnding": "Oct/2026"
-  },
-  {
-   "symbol": "WOR",
-   "time": "time-after-hours",
-   "fiscalQuarterEnding": "Nov/2026"
-  },
-  {
-   "symbol": "OGI",
-   "time": "time-not-supplied",
-   "fiscalQuarterEnding": "Sep/2026"
-  },
-  {
-   "symbol": "CSPI",
-   "time": "time-not-supplied",
-   "fiscalQuarterEnding": "Sep/2026"
-  },
-  {
-   "symbol": "GNSS",
-   "time": "time-after-hours",
-   "fiscalQuarterEnding": "Sep/2026"
-  },
-  {
-   "symbol": "NMTC",
-   "time": "time-not-supplied",
-   "fiscalQuarterEnding": "Sep/2026"
-  }
- ],
- "2026-12-16": [
-  {
-   "symbol": "JBL",
-   "time": "time-pre-market",
-   "fiscalQuarterEnding": "Nov/2026"
-  },
-  {
-   "symbol": "LEN",
-   "time": "time-after-hours",
-   "fiscalQuarterEnding": "Nov/2026"
-  },
-  {
-   "symbol": "LEN.B",
-   "time": "time-after-hours",
-   "fiscalQuarterEnding": "Nov/2026"
-  },
-  {
-   "symbol": "TTC",
-   "time": "time-pre-market",
-   "fiscalQuarterEnding": "Oct/2026"
-  },
-  {
-   "symbol": "ABM",
-   "time": "time-pre-market",
-   "fiscalQuarterEnding": "Oct/2026"
-  },
-  {
-   "symbol": "WS",
-   "time": "time-not-supplied",
-   "fiscalQuarterEnding": "Nov/2026"
-  },
-  {
-   "symbol": "EPAC",
-   "time": "time-not-supplied",
-   "fiscalQuarterEnding": "Nov/2026"
-  },
-  {
-   "symbol": "MLKN",
-   "time": "time-after-hours",
-   "fiscalQuarterEnding": "Nov/2026"
-  },
-  {
-   "symbol": "OPXS",
-   "time": "time-not-supplied",
-   "fiscalQuarterEnding": "Sep/2026"
-  },
-  {
-   "symbol": "YI",
-   "time": "time-not-supplied",
-   "fiscalQuarterEnding": "Sep/2026"
-  },
-  {
-   "symbol": "JOB",
-   "time": "time-not-supplied",
-   "fiscalQuarterEnding": "Sep/2026"
-  }
- ],
  "2026-12-17": [
   {
    "symbol": "MU",
@@ -905,23 +400,13 @@
   },
   {
    "symbol": "CTAS",
-   "time": "time-not-supplied",
+   "time": "time-pre-market",
    "fiscalQuarterEnding": "Nov/2026"
   },
   {
    "symbol": "NKE",
    "time": "time-after-hours",
    "fiscalQuarterEnding": "Nov/2026"
-  },
-  {
-   "symbol": "HEI",
-   "time": "time-not-supplied",
-   "fiscalQuarterEnding": "Oct/2026"
-  },
-  {
-   "symbol": "HEI.A",
-   "time": "time-not-supplied",
-   "fiscalQuarterEnding": "Oct/2026"
   },
   {
    "symbol": "GIS",
@@ -945,13 +430,13 @@
   },
   {
    "symbol": "BB",
-   "time": "time-pre-market",
+   "time": "time-after-hours",
    "fiscalQuarterEnding": "Nov/2026"
   },
   {
-   "symbol": "KBH",
+   "symbol": "HUBG",
    "time": "time-not-supplied",
-   "fiscalQuarterEnding": "Nov/2026"
+   "fiscalQuarterEnding": "Sep/2026"
   },
   {
    "symbol": "AVO",
@@ -965,16 +450,41 @@
   },
   {
    "symbol": "SCHL",
-   "time": "time-not-supplied",
+   "time": "time-after-hours",
    "fiscalQuarterEnding": "Nov/2026"
   },
   {
-   "symbol": "IA",
+   "symbol": "QUIT",
    "time": "time-not-supplied",
    "fiscalQuarterEnding": "Sep/2026"
   },
   {
+   "symbol": "IA",
+   "time": "time-pre-market",
+   "fiscalQuarterEnding": "Sep/2026"
+  },
+  {
+   "symbol": "ARQQ",
+   "time": "time-pre-market",
+   "fiscalQuarterEnding": "Sep/2026"
+  },
+  {
+   "symbol": "FWDI",
+   "time": "time-after-hours",
+   "fiscalQuarterEnding": "Sep/2026"
+  },
+  {
    "symbol": "UXIN",
+   "time": "time-not-supplied",
+   "fiscalQuarterEnding": "Sep/2026"
+  },
+  {
+   "symbol": "HUCK",
+   "time": "time-not-supplied",
+   "fiscalQuarterEnding": "Oct/2026"
+  },
+  {
+   "symbol": "ICG",
    "time": "time-not-supplied",
    "fiscalQuarterEnding": "Sep/2026"
   },
@@ -989,7 +499,22 @@
    "fiscalQuarterEnding": "Sep/2026"
   },
   {
-   "symbol": "SDA",
+   "symbol": "SHPH",
+   "time": "time-not-supplied",
+   "fiscalQuarterEnding": "Sep/2026"
+  },
+  {
+   "symbol": "BZAI",
+   "time": "time-not-supplied",
+   "fiscalQuarterEnding": "Sep/2026"
+  },
+  {
+   "symbol": "DTSS",
+   "time": "time-not-supplied",
+   "fiscalQuarterEnding": "Sep/2026"
+  },
+  {
+   "symbol": "PRT",
    "time": "time-not-supplied",
    "fiscalQuarterEnding": "Sep/2026"
   },
@@ -999,20 +524,30 @@
    "fiscalQuarterEnding": "Sep/2026"
   },
   {
+   "symbol": "MTR",
+   "time": "time-not-supplied",
+   "fiscalQuarterEnding": "Sep/2026"
+  },
+  {
    "symbol": "PMCB",
    "time": "time-not-supplied",
    "fiscalQuarterEnding": "Oct/2026"
+  },
+  {
+   "symbol": "SEGG",
+   "time": "time-not-supplied",
+   "fiscalQuarterEnding": "Sep/2026"
+  },
+  {
+   "symbol": "ITP",
+   "time": "time-not-supplied",
+   "fiscalQuarterEnding": "Sep/2026"
   }
  ],
  "2026-12-18": [
   {
-   "symbol": "PAYX",
-   "time": "time-not-supplied",
-   "fiscalQuarterEnding": "Nov/2026"
-  },
-  {
    "symbol": "CCL",
-   "time": "time-not-supplied",
+   "time": "time-pre-market",
    "fiscalQuarterEnding": "Nov/2026"
   },
   {
@@ -1021,18 +556,8 @@
    "fiscalQuarterEnding": "Nov/2026"
   },
   {
-   "symbol": "LW",
-   "time": "time-not-supplied",
-   "fiscalQuarterEnding": "Nov/2026"
-  },
-  {
-   "symbol": "CAG",
-   "time": "time-not-supplied",
-   "fiscalQuarterEnding": "Nov/2026"
-  },
-  {
    "symbol": "WGO",
-   "time": "time-not-supplied",
+   "time": "time-pre-market",
    "fiscalQuarterEnding": "Nov/2026"
   },
   {
@@ -1068,27 +593,17 @@
    "fiscalQuarterEnding": "Oct/2026"
   },
   {
-   "symbol": "CSBR",
-   "time": "time-not-supplied",
-   "fiscalQuarterEnding": "Oct/2026"
-  },
-  {
-   "symbol": "HYFT",
-   "time": "time-not-supplied",
-   "fiscalQuarterEnding": "Oct/2026"
-  },
-  {
-   "symbol": "ARKR",
-   "time": "time-not-supplied",
-   "fiscalQuarterEnding": "Sep/2026"
-  },
-  {
-   "symbol": "HSCS",
-   "time": "time-not-supplied",
+   "symbol": "RFIL",
+   "time": "time-after-hours",
    "fiscalQuarterEnding": "Oct/2026"
   },
   {
    "symbol": "IHT",
+   "time": "time-not-supplied",
+   "fiscalQuarterEnding": "Oct/2026"
+  },
+  {
+   "symbol": "HSCS",
    "time": "time-not-supplied",
    "fiscalQuarterEnding": "Oct/2026"
   },

@@ -149,6 +149,15 @@
  ],
  "AMGN": [
   {
+   "exOrEffDate": "02/12/2027",
+   "type": "Cash",
+   "amount": "$2.64",
+   "declarationDate": "12/08/2026",
+   "recordDate": "02/12/2027",
+   "paymentDate": "03/05/2027",
+   "currency": "USD"
+  },
+  {
    "exOrEffDate": "11/20/2026",
    "type": "Cash",
    "amount": "$2.52",
@@ -209,15 +218,6 @@
    "declarationDate": "03/04/2025",
    "recordDate": "05/16/2025",
    "paymentDate": "06/06/2025",
-   "currency": "USD"
-  },
-  {
-   "exOrEffDate": "02/14/2025",
-   "type": "Cash",
-   "amount": "$2.38",
-   "declarationDate": "12/10/2024",
-   "recordDate": "02/14/2025",
-   "paymentDate": "03/07/2025",
    "currency": "USD"
   }
  ],
@@ -445,6 +445,24 @@
  ],
  "PCAR": [
   {
+   "exOrEffDate": "02/10/2027",
+   "type": "Cash",
+   "amount": "$0.35",
+   "declarationDate": "N/A",
+   "recordDate": "02/10/2027",
+   "paymentDate": "03/03/2027",
+   "currency": "USD"
+  },
+  {
+   "exOrEffDate": "12/18/2026",
+   "type": "Cash",
+   "amount": "$1.80",
+   "declarationDate": "N/A",
+   "recordDate": "12/18/2026",
+   "paymentDate": "01/06/2027",
+   "currency": "USD"
+  },
+  {
    "exOrEffDate": "11/10/2026",
    "type": "Cash",
    "amount": "$0.35",
@@ -496,24 +514,6 @@
    "declarationDate": "N/A",
    "recordDate": "11/12/2025",
    "paymentDate": "12/03/2025",
-   "currency": "USD"
-  },
-  {
-   "exOrEffDate": "08/14/2025",
-   "type": "Cash",
-   "amount": "$0.33",
-   "declarationDate": "N/A",
-   "recordDate": "08/14/2025",
-   "paymentDate": "09/04/2025",
-   "currency": "USD"
-  },
-  {
-   "exOrEffDate": "05/14/2025",
-   "type": "Cash",
-   "amount": "$0.33",
-   "declarationDate": "N/A",
-   "recordDate": "05/14/2025",
-   "paymentDate": "06/04/2025",
    "currency": "USD"
   }
  ],
@@ -1935,6 +1935,15 @@
  "ISRG": [],
  "MRVL": [
   {
+   "exOrEffDate": "01/08/2027",
+   "type": "Cash",
+   "amount": "$0.06",
+   "declarationDate": "12/10/2026",
+   "recordDate": "01/08/2027",
+   "paymentDate": "01/28/2027",
+   "currency": "USD"
+  },
+  {
    "exOrEffDate": "10/09/2026",
    "type": "Cash",
    "amount": "$0.06",
@@ -1995,15 +2004,6 @@
    "declarationDate": "03/20/2025",
    "recordDate": "04/11/2025",
    "paymentDate": "05/01/2025",
-   "currency": "USD"
-  },
-  {
-   "exOrEffDate": "01/10/2025",
-   "type": "Cash",
-   "amount": "$0.06",
-   "declarationDate": "12/12/2024",
-   "recordDate": "01/10/2025",
-   "paymentDate": "01/30/2025",
    "currency": "USD"
   }
  ],
@@ -3346,6 +3346,15 @@
  ],
  "MPWR": [
   {
+   "exOrEffDate": "12/31/2026",
+   "type": "Cash",
+   "amount": "$2.00",
+   "declarationDate": "12/10/2026",
+   "recordDate": "12/31/2026",
+   "paymentDate": "01/15/2027",
+   "currency": "USD"
+  },
+  {
    "exOrEffDate": "09/30/2026",
    "type": "Cash",
    "amount": "$2.00",
@@ -3407,19 +3416,19 @@
    "recordDate": "03/31/2025",
    "paymentDate": "04/15/2025",
    "currency": "USD"
-  },
-  {
-   "exOrEffDate": "12/31/2024",
-   "type": "Cash",
-   "amount": "$1.25",
-   "declarationDate": "12/13/2024",
-   "recordDate": "12/31/2024",
-   "paymentDate": "01/15/2025",
-   "currency": "USD"
   }
  ],
  "DXCM": [],
  "TMUS": [
+  {
+   "exOrEffDate": "02/25/2027",
+   "type": "Cash",
+   "amount": "$1.17",
+   "declarationDate": "12/03/2026",
+   "recordDate": "02/25/2027",
+   "paymentDate": "03/11/2027",
+   "currency": "USD"
+  },
   {
    "exOrEffDate": "11/25/2026",
    "type": "Cash",
@@ -3481,15 +3490,6 @@
    "declarationDate": "02/06/2025",
    "recordDate": "05/30/2025",
    "paymentDate": "06/12/2025",
-   "currency": "USD"
-  },
-  {
-   "exOrEffDate": "02/28/2025",
-   "type": "Cash",
-   "amount": "$0.88",
-   "declarationDate": "11/21/2024",
-   "recordDate": "02/28/2025",
-   "paymentDate": "03/13/2025",
    "currency": "USD"
   }
  ],
@@ -3569,6 +3569,15 @@
  ],
  "KDP": [
   {
+   "exOrEffDate": "01/04/2027",
+   "type": "Cash",
+   "amount": "$0.23",
+   "declarationDate": "12/09/2026",
+   "recordDate": "01/04/2027",
+   "paymentDate": "01/15/2027",
+   "currency": "USD"
+  },
+  {
    "exOrEffDate": "09/28/2026",
    "type": "Cash",
    "amount": "$0.23",
@@ -3630,19 +3639,19 @@
    "recordDate": "03/28/2025",
    "paymentDate": "04/11/2025",
    "currency": "USD"
-  },
-  {
-   "exOrEffDate": "01/03/2025",
-   "type": "Cash",
-   "amount": "$0.23",
-   "declarationDate": "12/10/2024",
-   "recordDate": "01/03/2025",
-   "paymentDate": "01/17/2025",
-   "currency": "USD"
   }
  ],
  "NBIS": [],
  "AVGO": [
+  {
+   "exOrEffDate": "12/21/2026",
+   "type": "Cash",
+   "amount": "$0.72",
+   "declarationDate": "12/07/2026",
+   "recordDate": "12/21/2026",
+   "paymentDate": "12/31/2026",
+   "currency": "USD"
+  },
   {
    "exOrEffDate": "09/21/2026",
    "type": "Cash",
@@ -3704,15 +3713,6 @@
    "declarationDate": "03/05/2025",
    "recordDate": "03/20/2025",
    "paymentDate": "03/31/2025",
-   "currency": "USD"
-  },
-  {
-   "exOrEffDate": "12/23/2024",
-   "type": "Cash",
-   "amount": "$0.59",
-   "declarationDate": "12/11/2024",
-   "recordDate": "12/23/2024",
-   "paymentDate": "12/31/2024",
    "currency": "USD"
   }
  ],
